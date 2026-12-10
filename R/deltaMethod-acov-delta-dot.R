@@ -9,8 +9,10 @@
 #' @family Delta Method Functions
 #' @keywords deltaMethod acov internal
 #' @noRd
-.ACovDelta <- function(jcap,
-                       acov) {
+.ACovDelta <- function(
+  jcap,
+  acov
+) {
   jcap %*% tcrossprod(
     x = acov,
     y = jcap

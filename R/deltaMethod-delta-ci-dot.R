@@ -18,8 +18,10 @@
 #' @family Delta Method Functions
 #' @keywords deltaMethod ci internal
 #' @noRd
-.DeltaCI <- function(object,
-                     alpha) {
+.DeltaCI <- function(
+  object,
+  alpha
+) {
   if (is.null(x = alpha)) {
     alpha <- object$args$alpha
   }

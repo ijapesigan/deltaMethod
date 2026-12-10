@@ -21,7 +21,7 @@ type <- "cran"
 
 rproject_ver <- NULL
 
-lint_error <- FALSE
+lint_error <- TRUE
 
 pkg_cran <- c()
 
