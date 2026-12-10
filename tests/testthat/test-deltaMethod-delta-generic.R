@@ -1,9 +1,7 @@
 ## ---- test-deltaMethod-delta-generic
 lapply(
   X = 1,
-  FUN = function(i,
-                 tol,
-                 text) {
+  FUN = function(i, tol, text) {
     testthat::skip_on_cran()
     message(text)
     object <- stats::glm(
@@ -123,8 +121,7 @@ lapply(
 ## ---- test-deltaMethod-delta-generic-one-coefficient
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     testthat::skip_if_not_installed(pkg = "numDeriv")
     message(text)

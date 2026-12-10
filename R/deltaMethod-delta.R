@@ -61,14 +61,16 @@
 #' @export
 #' @family Delta Method Functions
 #' @keywords deltaMethod
-Delta <- function(coef,
-                  vcov,
-                  func,
-                  ...,
-                  theta = 0,
-                  alpha = c(0.05, 0.01, 0.001),
-                  z = TRUE,
-                  df = NULL) {
+Delta <- function(
+  coef,
+  vcov,
+  func,
+  ...,
+  theta = 0,
+  alpha = c(0.05, 0.01, 0.001),
+  z = TRUE,
+  df = NULL
+) {
   if (!z) {
     if (is.null(x = df)) {
       stop(

@@ -53,12 +53,14 @@
 #' @export
 #' @family Delta Method Functions
 #' @keywords deltaMethod
-DeltaGeneric <- function(object,
-                         def,
-                         theta = 0,
-                         alpha = c(0.05, 0.01, 0.001),
-                         z = TRUE,
-                         df = NULL) {
+DeltaGeneric <- function(
+  object,
+  def,
+  theta = 0,
+  alpha = c(0.05, 0.01, 0.001),
+  z = TRUE,
+  df = NULL
+) {
   if (!z) {
     if (is.null(x = df)) {
       stop(
@@ -78,8 +80,10 @@ DeltaGeneric <- function(object,
     df = df
   )
   ## function
-  func <- function(coef,
-                   def) {
+  func <- function(
+    coef,
+    def
+  ) {
     env <- list2env(
       x = as.list(x = coef)
     )

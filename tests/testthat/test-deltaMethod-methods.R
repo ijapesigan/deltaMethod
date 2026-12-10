@@ -1,9 +1,7 @@
 ## ---- test-deltaMethod-methods
 lapply(
   X = 1,
-  FUN = function(i,
-                 tol,
-                 text) {
+  FUN = function(i, tol, text) {
     testthat::skip_on_cran()
     message(text)
     object <- stats::glm(
@@ -44,8 +42,14 @@ lapply(
         testthat::expect_identical(
           object = colnames(x = ci),
           expected = c(
-            "est", "se", "z", "p",
-            "0.5%", "2.5%", "97.5%", "99.5%"
+            "est",
+            "se",
+            "z",
+            "p",
+            "0.5%",
+            "2.5%",
+            "97.5%",
+            "99.5%"
           )
         )
         testthat::expect_equal(

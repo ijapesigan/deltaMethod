@@ -35,10 +35,12 @@
 #'
 #' @keywords methods
 #' @export
-print.deltamethod <- function(x,
-                              alpha = NULL,
-                              digits = 4,
-                              ...) {
+print.deltamethod <- function(
+  x,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   cat("Call:\n")
   base::print(x = x$call)
   base::print(
@@ -89,10 +91,12 @@ print.deltamethod <- function(x,
 #'
 #' @keywords methods
 #' @export
-summary.deltamethod <- function(object,
-                                alpha = NULL,
-                                digits = 4,
-                                ...) {
+summary.deltamethod <- function(
+  object,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   if (interactive()) {
     # nocov start
     cat("Call:\n")
@@ -138,8 +142,10 @@ summary.deltamethod <- function(object,
 #'
 #' @keywords methods
 #' @export
-vcov.deltamethod <- function(object,
-                             ...) {
+vcov.deltamethod <- function(
+  object,
+  ...
+) {
   object$vcov
 }
 
@@ -168,8 +174,10 @@ vcov.deltamethod <- function(object,
 #'
 #' @keywords methods
 #' @export
-coef.deltamethod <- function(object,
-                             ...) {
+coef.deltamethod <- function(
+  object,
+  ...
+) {
   object$est
 }
 
@@ -203,10 +211,12 @@ coef.deltamethod <- function(object,
 #'
 #' @keywords methods
 #' @export
-confint.deltamethod <- function(object,
-                                parm = NULL,
-                                level = 0.95,
-                                ...) {
+confint.deltamethod <- function(
+  object,
+  parm = NULL,
+  level = 0.95,
+  ...
+) {
   if (is.null(x = parm)) {
     parm <- seq_along(
       along.with = object$est

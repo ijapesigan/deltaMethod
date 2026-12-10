@@ -1,9 +1,7 @@
 ## ---- test-deltaMethod-delta-ci-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 tol,
-                 text) {
+  FUN = function(i, tol, text) {
     testthat::skip_on_cran()
     message(text)
     object <- stats::glm(
