@@ -1,7 +1,7 @@
 deltaMethod
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-10 16:45:25
+2026-12-10 19:20:01
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
